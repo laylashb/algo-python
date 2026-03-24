@@ -1,11 +1,17 @@
-premier projet
+# 🐍 Premier Projet Python
 
-python
+Projet réalisé dans le cadre de ma **Prépa Cybersécurité**, promo 2026.
 
-cours de la semaine du 2 février
+## 📚 Contexte
 
-professeur ABDALLA
+- Cours de la semaine du 2 février  
+- Professeur : **ABDALLA**  
+- Langage : **Python**  
 
-Prépa Cybersécurité 
+## 🎯 Objectif
 
-Promo 2026
+Découvrir les bases de Python et appliquer les concepts vus en cours.
+
+---
+
+✍️ Projet réalisé dans un cadre pédagogique.
